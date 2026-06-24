@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Output
+skills/data-layer/output/
+
+# User data
+skills/data-layer/style.yaml
+skills/data-layer/corpus/
+skills/data-layer/lessons/
+skills/data-layer/playbook.md
+skills/data-layer/history.yaml
+skills/data-layer/config.yaml
+
+# OS
+.DS_Store

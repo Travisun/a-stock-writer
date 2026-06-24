@@ -1,0 +1,18 @@
+{
+  "name": "a-stock-writer",
+  "version": "1.0.0",
+  "description": "A股个股投研公众号写作助手：基于真实数据的深度投研文章生成，融合反AI检测写作规范与个性化IP定制",
+  "author": {
+    "name": "Codex User"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AStockWriter",
+    "shortDescription": "基于真实数据的A股投研公众号文章写作",
+    "longDescription": "AStockWriter 专为A股投研类公众号设计，融合 WeWrite 全流程写作管道与 humanizer-zh 反AI检测规则。写作前通过深度问卷定制个人IP风格，写作中通过 AStockLayer 数据层获取实时行情、财务、资金等真实数据，确保每篇文章都有真实数据锚点。支持7套投研专属框架（价值分析、技术面、产业链、财报解读、热点追踪、对比评测、实盘复盘），5种写作人格，全流程反AI检测。",
+    "developerName": "Codex User",
+    "category": "Writing",
+    "capabilities": ["股票投研写作", "公众号内容创作", "反AI检测写作"],
+    "defaultPrompt": "帮我写一篇关于某只股票的投研公众号文章"
+  }
+}
